@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="/assets/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bebas+Neue&family=Bungee&family=Fredoka:wght@300..700&family=Luckiest+Guy&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body class="bg-light">
+   
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top shadow-sm">
+    <div class="container-fluid justify-content-center">
+        <div class="row w-100">
+        <div class="d-flex align-items-center justify-content-between col-lg-6 col-12">
+           <div class="d-flex align-items-center justify-content-between w-100 px-3">
+  <a class="navbar-brand logo mb-0" href="/index2.html">YWH</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+</div>
+            
+        </div>
+         <div class="collapse navbar-collapse mt-2 col-6" id="navbarNavAltMarkup">
+            
+            <div class="d-flex flex-column flex-lg-row justify-content-end align-items-lg-center w-100 gap-4 text-center">
+                
+                    <a class="nav-link active" aria-current="page" href="#">About</a>
+                    <a class="nav-link active" aria-current="page" href="#">Safety</a>
+                    <a class="nav-link active btn btn-dark p-2" aria-current="page" href="#">Logout</a>
+                    
+                
+                
+            </div><hr>
+        </div>
+        <div class="d-flex justify-content-center col-12 col-lg-7 mt-2 mx-auto">
+                    <ul class="nav nav-pills  d-flex flex-grow-1 w-lg-100 justify-content-center align-items-center text-center" id="profile_tabs" role="tablist">
+                            <li class="nav-item  flex-fill text-center " role="presentation">
+                                <button class="nav-link active w-100 bg-trans" id="write_tab" data-bs-toggle="tab" data-bs-target="#write-tab-pane" type="button" role="tab" aria-controls="write-tab-pane" aria-selected="true"><i class="bi bi-pencil-fill"></i></button>
+                            </li>
+                           
+                            <li class="nav-item flex-fill text-center " role="presentation">
+                                <button class="nav-link w-100" id="profile-tab" data-bs-toggle="tab" data-bs-target="#friends-write-tab-pane" type="button" role="tab" aria-controls="friends-write-tab-pane" aria-selected="false"><i class="bi bi-view-list"></i></button>
+                            </li>
+                            <li class="nav-item flex-fill text-center " role="presentation">
+                                <button class="nav-link w-100" id="friends-tab" data-bs-toggle="tab" data-bs-target="#friends-tab-pane" type="button" role="tab" aria-controls="friends-tab-pane" aria-selected="false"><i class="bi bi-people-fill"></i></button>
+                            </li>
+                            <li class="nav-item flex-fill text-center mx-lg-2" role="presentation">
+                                <button class="nav-link w-100 position-relative" id="requests-tab" data-bs-toggle="tab" data-bs-target="#request-tab-pane" type="button" role="tab" aria-controls="request-tab-pane" aria-selected="false"><i class="bi bi-bell-fill"></i><span class="position-absolute top-50 start-90 translate-middle p-1 bg-danger border border-light rounded-circle"></span></button>
+                            </li>
+                            
+                           
+                        </ul>
+        </div>
+       
+                
+        
+      </div>  
+    </div>
+</nav>
+<div class="container-fluid profile">
+    <div class="row">
+        <div class="col-lg-3 col-12 mb-3" >
+             <div class="w-75 d-flex container justify-content-center shadow-sm rounded bg-white">
+                <div class="row " id="mini_profile">
+                    <div class="d-flex col-12 justify-content-center" id="avatar">
+                        <img class="img-fluid" src="assets/halloween_monstaer_avatar-12.png">
+                    </div>
+                    <div class="col-12 justify-content-center" >
+                        <div class="d-flex flex-column">
+                            <h2 class="text-center text-center">SparklyMadAnt</h2>
+                            <h4 class="muted text-body-secondary text-center">Aspiring Writer</h4>
+                            <h4 class="muted small text-body-secondary text-center">My Group: Trestle Glen Afterschool Program</h4>
+                            
+                        </div>
+                        <div class="d-flex flex-row w-100 justify-content-center gap-3 my-2 mx-auto mx-lg-0">
+                            <h4 class="text-center profile_stats text-muted"><span class="accented_text">12</span> Stories</h4>
+                            <h4 class="text-center profile_stats text-muted"><span class="accented_text">10</span> Friends</h4>
+                            <h4 class="text-center profile_stats text-muted"><span class="accented_text">80</span> Likes</h4>
+                        </div>
+                    </div>
+                    
+                </div>
+                <!--PROFILE TABS-->
+                
+            </div>
+        </div>
+        <div class="col-lg-9 col-12 pe-lg-5">
+                <div class="row shadow-sm p-3  bg-white rounded">
+        <div class="col-12">
+            <div class="tab-content w-100" id="profile_tabs_content">
+                <!--WRITE TAB-->
+                    <div class="tab-pane fade  show active w-100" id="write-tab-pane" role="tabpanel" aria-labelledby="pills-write-tab" tabindex="0">
+                        
+                        <div class="row">
+                            <h2 class="profile_title">Create an Entry</h2>
+                            <div class="col-1 d-flex justify-content-center align-items-center writingAvatar">
+                                <div class="avatar-img justify-content-center align-items-center"><img class="img-fluid" src="/assets/halloween_monstaer_avatar-12.png"></div>
+                            </div>
+                            <div class="d-flex col-lg-11 col-12 justify-content-center align-items-center">
+                                <a class="fakeInput bg-white shadow-sm p-3 w-100 text-decoration-none text-dark" data-bs-toggle="modal" data-bs-target="#exampleModal"><div class=" justify-self-center" >Start Writing...</div></a> 
+                            </div>
+                        </div>
+                        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                <div class="modal-header">
+                                    <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                <div class="d-flex w-100 flex-grow-1" id="post_form">
+                            <form class="d-flex w-100 flex-column flex-grow-1">
+                               <div class="d-flex flex-row justify-content-between"> <h3>Let's Write!</h3>
+                                    <div class="form-check form-switch form-check-reverse" id="post_vis">
+                                        <input class="form-check-input" type="checkbox" id="switchCheckReverse">
+                                        <label class="form-check-label" for="switchCheckReverse">Current Status: <span id="private">Private</span><span id="public">Public</span></label>
+                                    </div>
+                                </div>
+                                <h4 class="small text-muted">Write a story, poem, journal entry, or anything creative!</h4>
+                                <label for="title" class="form-label mt-2">Title</label>
+                                <input type="text" id="title" class="form-control rounded bg-light mb-2" placeholder="Give your writing a title...">
+                                <label for="myWriting" class="form-label mt-2">Writing</label>
+                                <textarea class="form-control w-100 rounded bg-light flex-grow-1" id="myWriting" placeholder="Start writing..."></textarea>
+                                    <div class="post_buttons my-2 d-flex flex-row justify-content-between"><div class="d-flex gap-2"><button type="button" class="btn btn-light">Browse Templates</button><button type="button" class="btn btn-dark">Weekly Challenge!</button></div><div class="d-flex gap-2"><button type="button" class="btn btn-light">Save Draft</button><button type="button" class="btn btn-primary">Publish</button></div></div>
+                            </form>
+                                </div>
+                            </div>
+      
+                            </div>
+                            </div>
+                        </div>
+
+
+                        
+
+                        <!--MY WRITINGS-->
+                        
+                        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-scrollable">
+                                <div class="modal-content">
+                                <div class="modal-header">
+                                    <h1 class="modal-title fs-5" id="exampleModalLabel">Once Upon a Time</h1>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sed, voluptatibus. Et odit magnam mollitia, cumque commodi tenetur id vel suscipit eius ut error, voluptas nemo est ab soluta autem quisquam voluptatum similique deserunt dolores sint reiciendis recusandae placeat ullam. Excepturi necessitatibus, sit quo corporis nesciunt illum ipsa, vero, odio dolores et mollitia quae voluptatibus perspiciatis amet quia voluptas eaque a fugit deleniti nulla quam distinctio culpa! Reprehenderit harum ut nam voluptatibus delectus consectetur, est ducimus tenetur aliquam numquam provident iure exercitationem ullam commodi id minus deleniti ab eaque doloremque quod pariatur distinctio. Ipsa dolore quae quibusdam dignissimos neque harum officia repellat voluptas illum perferendis iure, delectus quasi deleniti. Nostrum itaque dolore sapiente quibusdam impedit unde. Voluptatibus impedit aut sit fugiat dolorem. A debitis error vitae doloribus quibusdam quae facilis id nemo quo corrupti, veniam nesciunt quod voluptas dolor impedit, esse sed nobis. Cumque officiis saepe, similique distinctio ratione illo asperiores exercitationem commodi. Sunt perferendis quam facere consequuntur dolore, nemo quod error a excepturi ratione blanditiis neque beatae magni id! Accusamus delectus officia corporis veniam fuga error, maxime molestias explicabo dicta nemo mollitia porro, illum minus quo? Consectetur possimus natus asperiores labore exercitationem. Fugit minima ipsa quaerat neque aperiam itaque dignissimos est vitae voluptatibus mollitia accusamus cum exercitationem, explicabo dolore, consectetur vero corrupti id facere molestias. Aperiam aspernatur, maiores, possimus, sunt non et id facilis vero nemo aliquid ipsa rerum ut vitae cumque. Sed ullam ab inventore nulla id saepe officiis nam animi necessitatibus consectetur odit commodi, rerum, soluta illo nihil, molestiae error voluptatibus iste reiciendis reprehenderit. Quae et sequi beatae laborum ullam accusantium voluptates minima ipsa quasi soluta sunt facere eum amet natus excepturi fugit, velit ratione alias esse? Voluptate animi architecto esse vero, iste quisquam. Nesciunt esse, expedita quo dignissimos ullam quos ipsam modi iusto error neque repudiandae rerum. Nemo quasi placeat cum esse molestiae voluptate ab recusandae deserunt quibusdam itaque aspernatur, nisi dolorem illo iure sed, ipsum, voluptatibus deleniti at iusto architecto. Ad ullam molestias ipsam quam et atque est modi nostrum culpa repudiandae esse illum, officia hic quia soluta expedita rem sit praesentium aspernatur quibusdam dicta ea. Quasi, accusantium, atque quia, iure nemo culpa doloribus esse suscipit incidunt fugit perferendis nisi! Tempora aliquam quae expedita, ducimus voluptatem, deserunt explicabo facilis qui non hic, saepe natus aspernatur quo! Dolores, est corporis consequatur nihil iusto unde quae quas repudiandae excepturi veritatis. Non, dolorum exercitationem! Nesciunt consequatur, quisquam hic, dolore laborum dolor eius, quas numquam porro alias sequi illo fugit aliquam incidunt placeat expedita vel assumenda quaerat voluptates nostrum consequuntur possimus necessitatibus labore. Aspernatur odio in reprehenderit unde architecto eligendi, fugit ratione adipisci doloremque possimus sunt quos vero beatae quam, praesentium ab dolor. Aperiam voluptatibus libero nihil ipsum ullam excepturi repellat dolore iste officia accusamus culpa ratione inventore vero distinctio a necessitatibus, odio earum reprehenderit? Hic debitis ea consequuntur at, nam error similique necessitatibus, totam repudiandae velit fuga? Soluta eos tenetur illum aut sapiente nobis corrupti doloribus, vitae consequuntur in repellendus velit quae expedita minus asperiores inventore quod magnam ducimus!
+                                </div>
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                </div>
+                                </div>
+                            </div>
+                            </div>
+                    <hr>
+                            <div class="row gy-3 align-items-stretch mt-5 bg-light rounded">
+                        <h2 class="my-3">My Entries</h2>
+                        <div class="col-12 col-lg-4" >
+                            <div class="card h-100">
+                           <span class="badge text-bg-warning w-25 visibilityBadge">Public</span>
+                            <div class="card-body myWritingCard">
+                                
+                                <h5 class="card-title">Once Upon a Time</h5>
+                                <p class="card-text d-flex mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti alias praesentium ipsam repudiandae nemo, dolorem molestiae dolorum est facilis dolor iste minus quidem obcaecati fugiat! Aliquam accusantium doloribus minus sequi. Aut atque delectus quae iste corporis quam, hic quo veritatis. Quo cum ab ullam dolorem tempore libero quibusdam quod, sit aliquam tempora eos repudiandae veritatis. Eius suscipit illo recusandae ex! Ratione accusamus adipisci nisi magni suscipit vero assumenda molestias minima voluptatum, itaque aut placeat facere beatae error natus cumque, eligendi iure dolorum ullam porro, voluptatibus quo totam! Consequuntur culpa mollitia neque autem quod, maiores veritatis temporibus explicabo magnam nam corrupti illum molestias est aspernatur sunt rerum dolore ipsum nisi reiciendis tempore accusamus nemo eveniet deserunt! Et, explicabo iusto facere fugit delectus incidunt. Hic explicabo aspernatur esse accusamus quod velit voluptatum nihil deleniti laboriosam, delectus ducimus accusantium eaque atque neque harum, sit ex non repudiandae minima sunt molestias commodi assumenda, aliquid tempora! Odit accusantium, rerum repellendus quo maxime ipsa possimus alias sint similique nisi pariatur consequuntur vel dignissimos minus nemo impedit corrupti nulla fuga quam sequi molestiae atque. Quis tempore at expedita ea. Provident vel facilis sit porro consequuntur odit quos? Maiores labore deserunt, minus eum numquam officiis doloremque in maxime.</p><a class="d-flex mb-3" href="#" data-bs-toggle="modal" data-bs-target="#exampleModal">...</a>
+                                <div class="myWritingActions d-flex flex-lg-row flex-column justify-content-between"><a href="#" class="btn btn-light">Delete</a><div class="d-flex flex-column flex-lg-row gap-1"><a href="#" class="btn btn-dark">Edit</a><a href="#" class="btn btn-dark">Make Private</a></div></div><div class="stats d-flex flex-lg-row gap-2 flex-column justify-content-end mt-3">
+                                            <div class="react d-flex flex-row bg-light p-1 rounded shadow-sm"><i class="bi bi-emoji-smile-fill smile"></i><i class="bi bi-emoji-laughing-fill happy"></i><span class="number_reactions ms-2">3</span></div>
+                                           <div class="others_react d-flex flex-row gap-4 p-1"><i class="bi bi-chat"> 1</i></div>
+                                        </div>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4" >
+                            <div class="card h-100">
+                           <span class="badge text-bg-warning w-25 visibilityBadge">Public</span>
+                            <div class="card-body myWritingCard">
+                                
+                                <h5 class="card-title">A Ghost</h5>
+                                <p class="card-text d-flex mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti alias praesentium ipsam repudiandae nemo, dolorem molestiae dolorum est facilis dolor iste minus quidem obcaecati fugiat! Aliquam accusantium doloribus minus sequi. Aut atque delectus quae iste corporis quam, hic quo veritatis. Quo cum ab ullam dolorem tempore libero quibusdam quod, sit aliquam tempora eos repudiandae veritatis. Eius suscipit illo recusandae ex! Ratione accusamus adipisci nisi magni suscipit vero assumenda molestias minima voluptatum, itaque aut placeat facere beatae error natus cumque, eligendi iure dolorum ullam porro, voluptatibus quo totam! Consequuntur culpa mollitia neque autem quod, maiores veritatis temporibus explicabo magnam nam corrupti illum molestias est aspernatur sunt rerum dolore ipsum nisi reiciendis tempore accusamus nemo eveniet deserunt! Et, explicabo iusto facere fugit delectus incidunt. Hic explicabo aspernatur esse accusamus quod velit voluptatum nihil deleniti laboriosam, delectus ducimus accusantium eaque atque neque harum, sit ex non repudiandae minima sunt molestias commodi assumenda, aliquid tempora! Odit accusantium, rerum repellendus quo maxime ipsa possimus alias sint similique nisi pariatur consequuntur vel dignissimos minus nemo impedit corrupti nulla fuga quam sequi molestiae atque. Quis tempore at expedita ea. Provident vel facilis sit porro consequuntur odit quos? Maiores labore deserunt, minus eum numquam officiis doloremque in maxime.</p><a class="d-flex mb-3" href="#">...</a>
+                                <div class="myWritingActions d-flex flex-lg-row flex-column justify-content-between"><a href="#" class="btn btn-light">Delete</a><div class="d-flex gap-1 flex-column flex-lg-row"><a href="#" class="btn btn-dark">Edit</a><a href="#" class="btn btn-dark">Make Private</a></div></div>
+                                <div class="stats d-flex flex-lg-row gap-2 flex-column justify-content-end mt-3">
+                                            <div class="react d-flex flex-row bg-light p-1 rounded shadow-sm"><i class="bi bi-hand-thumbs-up-fill"></i><i class="bi bi-heart-fill heart"></i><i class="bi bi-emoji-frown-fill sad"></i><i class="bi bi-emoji-smile-fill smile"></i><i class="bi bi-emoji-laughing-fill happy"></i><span class="number_reactions ms-2">20</span></div>
+                                           <div class="others_react d-flex flex-row gap-4 p-1"><i class="bi bi-chat"> 10</i></div>
+                                        </div>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4" >
+                            <div class="card h-100">
+                           <span class="badge purpleBadge text-bg-warning w-25 visibilityBadge">Private</span>
+                            <div class="card-body myWritingCard">
+                                
+                                <h5 class="card-title">The Happy Goat</h5>
+                                <p class="card-text d-flex mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti alias praesentium ipsam repudiandae nemo, dolorem molestiae dolorum est facilis dolor iste minus quidem obcaecati fugiat! Aliquam accusantium doloribus minus sequi. Aut atque delectus quae iste corporis quam, hic quo veritatis. Quo cum ab ullam dolorem tempore libero quibusdam quod, sit aliquam tempora eos repudiandae veritatis. Eius suscipit illo recusandae ex! Ratione accusamus adipisci nisi magni suscipit vero assumenda molestias minima voluptatum, itaque aut placeat facere beatae error natus cumque, eligendi iure dolorum ullam porro, voluptatibus quo totam! Consequuntur culpa mollitia neque autem quod, maiores veritatis temporibus explicabo magnam nam corrupti illum molestias est aspernatur sunt rerum dolore ipsum nisi reiciendis tempore accusamus nemo eveniet deserunt! Et, explicabo iusto facere fugit delectus incidunt. Hic explicabo aspernatur esse accusamus quod velit voluptatum nihil deleniti laboriosam, delectus ducimus accusantium eaque atque neque harum, sit ex non repudiandae minima sunt molestias commodi assumenda, aliquid tempora! Odit accusantium, rerum repellendus quo maxime ipsa possimus alias sint similique nisi pariatur consequuntur vel dignissimos minus nemo impedit corrupti nulla fuga quam sequi molestiae atque. Quis tempore at expedita ea. Provident vel facilis sit porro consequuntur odit quos? Maiores labore deserunt, minus eum numquam officiis doloremque in maxime.</p><a class="d-flex mb-3" href="#">...</a>
+                                <div class="myWritingActions d-flex flex-lg-row flex-column justify-content-between"><a href="#" class="btn btn-light">Delete</a><div class="d-flex gap-1 flex-column flex-lg-row"><a href="#" class="btn btn-dark">Edit</a><a href="#" class="btn btn-dark">Make Private</a></div></div>
+                                
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4" >
+                            <div class="card h-100">
+                           <span class="badge purpleBadge text-bg-warning w-25 visibilityBadge">Private</span>
+                            <div class="card-body myWritingCard">
+                                
+                                <h5 class="card-title">The Haunted Forest</h5>
+                                <p class="card-text d-flex mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti alias praesentium ipsam repudiandae nemo, dolorem molestiae dolorum est facilis dolor iste minus quidem obcaecati fugiat! Aliquam accusantium doloribus minus sequi. Aut atque delectus quae iste corporis quam, hic quo veritatis. Quo cum ab ullam dolorem tempore libero quibusdam quod, sit aliquam tempora eos repudiandae veritatis. Eius suscipit illo recusandae ex! Ratione accusamus adipisci nisi magni suscipit vero assumenda molestias minima voluptatum, itaque aut placeat facere beatae error natus cumque, eligendi iure dolorum ullam porro, voluptatibus quo totam! Consequuntur culpa mollitia neque autem quod, maiores veritatis temporibus explicabo magnam nam corrupti illum molestias est aspernatur sunt rerum dolore ipsum nisi reiciendis tempore accusamus nemo eveniet deserunt! Et, explicabo iusto facere fugit delectus incidunt. Hic explicabo aspernatur esse accusamus quod velit voluptatum nihil deleniti laboriosam, delectus ducimus accusantium eaque atque neque harum, sit ex non repudiandae minima sunt molestias commodi assumenda, aliquid tempora! Odit accusantium, rerum repellendus quo maxime ipsa possimus alias sint similique nisi pariatur consequuntur vel dignissimos minus nemo impedit corrupti nulla fuga quam sequi molestiae atque. Quis tempore at expedita ea. Provident vel facilis sit porro consequuntur odit quos? Maiores labore deserunt, minus eum numquam officiis doloremque in maxime.</p><a class="d-flex mb-3" href="#">...</a>
+                                <div class="myWritingActions d-flex flex-lg-row flex-column justify-content-between"><a href="#" class="btn btn-light">Delete</a><div class="d-flex gap-1 flex-column flex-lg-row"><a href="#" class="btn btn-dark">Edit</a><a href="#" class="btn btn-dark">Make Private</a></div></div>
+                                
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4" >
+                            <div class="card h-100">
+                           <span class="badge purpleBadge text-bg-warning w-25 visibilityBadge">Private</span>
+                            <div class="card-body myWritingCard">
+                                
+                                <h5 class="card-title">My Sister is Mean</h5>
+                                <p class="card-text d-flex mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti alias praesentium ipsam repudiandae nemo, dolorem molestiae dolorum est facilis dolor iste minus quidem obcaecati fugiat! Aliquam accusantium doloribus minus sequi. Aut atque delectus quae iste corporis quam, hic quo veritatis. Quo cum ab ullam dolorem tempore libero quibusdam quod, sit aliquam tempora eos repudiandae veritatis. Eius suscipit illo recusandae ex! Ratione accusamus adipisci nisi magni suscipit vero assumenda molestias minima voluptatum, itaque aut placeat facere beatae error natus cumque, eligendi iure dolorum ullam porro, voluptatibus quo totam! Consequuntur culpa mollitia neque autem quod, maiores veritatis temporibus explicabo magnam nam corrupti illum molestias est aspernatur sunt rerum dolore ipsum nisi reiciendis tempore accusamus nemo eveniet deserunt! Et, explicabo iusto facere fugit delectus incidunt. Hic explicabo aspernatur esse accusamus quod velit voluptatum nihil deleniti laboriosam, delectus ducimus accusantium eaque atque neque harum, sit ex non repudiandae minima sunt molestias commodi assumenda, aliquid tempora! Odit accusantium, rerum repellendus quo maxime ipsa possimus alias sint similique nisi pariatur consequuntur vel dignissimos minus nemo impedit corrupti nulla fuga quam sequi molestiae atque. Quis tempore at expedita ea. Provident vel facilis sit porro consequuntur odit quos? Maiores labore deserunt, minus eum numquam officiis doloremque in maxime.</p><a class="d-flex mb-3" href="#">...</a>
+                                <div class="myWritingActions d-flex flex-lg-row flex-column justify-content-between"><a href="#" class="btn btn-light">Delete</a><div class="d-flex gap-1 flex-column flex-lg-row"><a href="#" class="btn btn-dark">Edit</a><a href="#" class="btn btn-dark">Make Private</a></div></div>
+                               
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4" >
+                            <div class="card h-100">
+                           <span class="badge text-bg-warning w-25 visibilityBadge">Public</span>
+                            <div class="card-body myWritingCard">
+                                
+                                <h5 class="card-title">My Camping Trip</h5>
+                                <p class="card-text d-flex mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti alias praesentium ipsam repudiandae nemo, dolorem molestiae dolorum est facilis dolor iste minus quidem obcaecati fugiat! Aliquam accusantium doloribus minus sequi. Aut atque delectus quae iste corporis quam, hic quo veritatis. Quo cum ab ullam dolorem tempore libero quibusdam quod, sit aliquam tempora eos repudiandae veritatis. Eius suscipit illo recusandae ex! Ratione accusamus adipisci nisi magni suscipit vero assumenda molestias minima voluptatum, itaque aut placeat facere beatae error natus cumque, eligendi iure dolorum ullam porro, voluptatibus quo totam! Consequuntur culpa mollitia neque autem quod, maiores veritatis temporibus explicabo magnam nam corrupti illum molestias est aspernatur sunt rerum dolore ipsum nisi reiciendis tempore accusamus nemo eveniet deserunt! Et, explicabo iusto facere fugit delectus incidunt. Hic explicabo aspernatur esse accusamus quod velit voluptatum nihil deleniti laboriosam, delectus ducimus accusantium eaque atque neque harum, sit ex non repudiandae minima sunt molestias commodi assumenda, aliquid tempora! Odit accusantium, rerum repellendus quo maxime ipsa possimus alias sint similique nisi pariatur consequuntur vel dignissimos minus nemo impedit corrupti nulla fuga quam sequi molestiae atque. Quis tempore at expedita ea. Provident vel facilis sit porro consequuntur odit quos? Maiores labore deserunt, minus eum numquam officiis doloremque in maxime.</p><a class="d-flex mb-3" href="#">...</a>
+                                <div class="myWritingActions d-flex flex-lg-row flex-column justify-content-between"><a href="#" class="btn btn-light">Delete</a><div class="d-flex gap-1 flex-column flex-lg-row"><a href="#" class="btn btn-dark">Edit</a><a href="#" class="btn btn-dark">Make Private</a></div></div>
+                                <div class="stats d-flex flex-lg-row gap-2 flex-column justify-content-end mt-3">
+                                            <div class="react d-flex flex-row bg-light p-1 rounded shadow-sm"><i class="bi bi-hand-thumbs-up-fill"></i><i class="bi bi-heart-fill heart"></i><i class="bi bi-emoji-frown-fill sad"></i><i class="bi bi-emoji-smile-fill smile"></i><i class="bi bi-emoji-laughing-fill happy"></i><span class="number_reactions ms-2">20</span></div>
+                                           <div class="others_react d-flex flex-row gap-4 p-1"><i class="bi bi-chat"> 10</i></div>
+                                        </div>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4" >
+                            <div class="card h-100">
+                           <span class="badge text-bg-warning w-25 visibilityBadge">Public</span>
+                            <div class="card-body myWritingCard">
+                                
+                                <h5 class="card-title">Land of Time</h5>
+                                <p class="card-text d-flex mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti alias praesentium ipsam repudiandae nemo, dolorem molestiae dolorum est facilis dolor iste minus quidem obcaecati fugiat! Aliquam accusantium doloribus minus sequi. Aut atque delectus quae iste corporis quam, hic quo veritatis. Quo cum ab ullam dolorem tempore libero quibusdam quod, sit aliquam tempora eos repudiandae veritatis. Eius suscipit illo recusandae ex! Ratione accusamus adipisci nisi magni suscipit vero assumenda molestias minima voluptatum, itaque aut placeat facere beatae error natus cumque, eligendi iure dolorum ullam porro, voluptatibus quo totam! Consequuntur culpa mollitia neque autem quod, maiores veritatis temporibus explicabo magnam nam corrupti illum molestias est aspernatur sunt rerum dolore ipsum nisi reiciendis tempore accusamus nemo eveniet deserunt! Et, explicabo iusto facere fugit delectus incidunt. Hic explicabo aspernatur esse accusamus quod velit voluptatum nihil deleniti laboriosam, delectus ducimus accusantium eaque atque neque harum, sit ex non repudiandae minima sunt molestias commodi assumenda, aliquid tempora! Odit accusantium, rerum repellendus quo maxime ipsa possimus alias sint similique nisi pariatur consequuntur vel dignissimos minus nemo impedit corrupti nulla fuga quam sequi molestiae atque. Quis tempore at expedita ea. Provident vel facilis sit porro consequuntur odit quos? Maiores labore deserunt, minus eum numquam officiis doloremque in maxime.</p><a class="d-flex mb-3" href="#">...</a>
+                                <div class="myWritingActions d-flex flex-lg-row flex-column justify-content-between"><a href="#" class="btn btn-light">Delete</a><div class="d-flex gap-1 flex-column flex-lg-row"><a href="#" class="btn btn-dark">Edit</a><a href="#" class="btn btn-dark">Make Private</a></div></div>
+                                <div class="stats d-flex flex-lg-row gap-2 flex-column justify-content-end mt-3">
+                                            <div class="react d-flex flex-row bg-light p-1 rounded shadow-sm"><i class="bi bi-hand-thumbs-up-fill"></i><i class="bi bi-heart-fill heart"></i><i class="bi bi-emoji-frown-fill sad"></i><i class="bi bi-emoji-smile-fill smile"></i><i class="bi bi-emoji-laughing-fill happy"></i><span class="number_reactions ms-2">20</span></div>
+                                           <div class="others_react d-flex flex-row gap-4 p-1"><i class="bi bi-chat"> 10</i></div>
+                                        </div>
+                            </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    </div>
+                    <!--FRIENDS' WRITINGS TAB-->
+                    <div class="tab-pane fade" id="friends-write-tab-pane" role="tabpanel" aria-labelledby="pills-friends-write-tab" tabindex="0">
+                        <h2 class="profile_title">Entries from Friends</h2>
+                        <div class="d-flex w-100 flex-grow-1 flex-column" id="friend_writing">
+                            <div class="card mb-3 w-100">
+                                <div class="row g-0">
+                                    
+                                    <div class="col-md-2 p-2 d-flex flex-column">
+                                        <span class="badge text-white bg-warning w-50" id="new_badge">New!</span>
+                                    <img src="/assets/halloween_monstaer_avatar-02.png" class="img-fluid rounded-start" alt="...">
+                                    
+                                    <h3 class="text-body-secondary usernameText text-center mt-2">Username</h3>
+                                    
+                                    </div>
+                                    <div class="col-md-10">
+                                    <div class="card-body">
+                                        <div class="d-flex flex-lg-row flex-column-reverse justify-content-between mb-2 align-items-center"><h5 class="card-title mb-lg-0">My Day at the Beach</h5><a href="#" type="button" class="my-0 btn btn-light align-self-center">View Profile</a></div>
+                                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit unde ut dolore amet qui fugit inventore assumenda. Tenetur atque alias magnam rem quis! Pariatur aspernatur ipsa ipsam fuga temporibus. Laudantium amet, dolor incidunt aperiam sunt odio accusantium alias cupiditate illo tempore, exercitationem autem dolore eum dolores doloribus deserunt iure nobis! Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium quod unde id repellat dignissimos repudiandae cumque, debitis accusamus non molestias, quia delectus voluptatum harum asperiores excepturi labore fugit in sed nisi voluptates cum at sapiente. Veniam accusamus nemo ipsam iusto nobis exercitationem amet placeat quas dolorem repellat quisquam, ducimus labore sit eaque commodi qui esse nam laudantium. Natus voluptates tempore animi dolores repudiandae sunt? Exercitationem in doloribus quae dolorem fugiat fuga error voluptate iste fugit quo voluptates asperiores repudiandae blanditiis itaque architecto voluptatum culpa sunt, ducimus magni pariatur eveniet libero non! Nemo, voluptas. Quo, placeat incidunt. Voluptatibus optio cupiditate tenetur!</p>
+                                        <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+                                        <div class="myReactions d-flex flex-row gap-3 mb-4 mt-2">
+                                            <button type="button" class="btn btn-light"><i class="bi bi-hand-thumbs-up-fill"></i> React</button><button type="button" class="btn btn-light">Comment</button>
+                                        </div>
+                                        <div class="stats d-flex flex-row gap-2">
+                                            <div class="react d-flex flex-row bg-light p-1 rounded shadow-sm"><i class="bi bi-hand-thumbs-up-fill"></i><i class="bi bi-heart-fill heart"></i><i class="bi bi-emoji-frown-fill sad"></i><i class="bi bi-emoji-smile-fill smile"></i><i class="bi bi-emoji-laughing-fill happy"></i><span class="number_reactions ms-2">20</span></div>
+                                           <div class="others_react d-flex flex-row gap-4 p-1"><i class="bi bi-chat"> 10</i></div>
+                                        </div>
+                                        
+                                    </div>
+                                    
+                                    </div>
+                                </div>
+                           </div>
+                            <div class="card mb-3 w-100">
+                                <div class="row g-0">
+                                    
+                                <div class="col-md-2 p-2 d-flex flex-column">                                        
+                                    <span class="badge text-white bg-warning w-50" id="new_badge">New!</span>
+                                    <img src="/assets/halloween_monstaer_avatar-03.png" class="img-fluid rounded-start" alt="...">
+                                    <h3 class="text-body-secondary usernameText text-center mt-2">SpookyDroolBat</h3>
+                                    </div>
+                                    <div class="col-md-10">
+                                    <div class="card-body">
+                                        <div class="d-flex flex-lg-row flex-column-reverse justify-content-between mb-2 align-items-center"><h5 class="card-title mb-lg-0">Last Week</h5><a href="#" type="button" class="my-0 btn btn-light align-self-center">View Profile</a></div>
+                                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit unde ut dolore amet qui fugit inventore assumenda. Tenetur atque alias magnam rem quis! Pariatur aspernatur ipsa ipsam fuga temporibus. Laudantium amet, dolor incidunt aperiam sunt odio accusantium alias cupiditate illo tempore, exercitationem autem dolore eum dolores doloribus deserunt iure nobis! Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium quod unde id repellat dignissimos repudiandae cumque, debitis accusamus non molestias, quia delectus voluptatum harum asperiores excepturi labore fugit in sed nisi voluptates cum at sapiente. Veniam accusamus nemo ipsam iusto nobis exercitationem amet placeat quas dolorem repellat quisquam, ducimus labore sit eaque commodi qui esse nam laudantium. Natus voluptates tempore animi dolores repudiandae sunt? Exercitationem in doloribus quae dolorem fugiat fuga error voluptate iste fugit quo voluptates asperiores repudiandae blanditiis itaque architecto voluptatum culpa sunt, ducimus magni pariatur eveniet libero non! Nemo, voluptas. Quo, placeat incidunt. Voluptatibus optio cupiditate tenetur!</p>
+                                        <p class="card-text"><small class="text-body-secondary">Last updated 3 hrs ago</small></p>
+                                        <div class="myReactions d-flex flex-row gap-3 mb-4 mt-2">
+                                            <button type="button" class="btn btn-light"><i class="bi bi-hand-thumbs-up-fill"></i> React</button><button type="button" class="btn btn-light">Comment</button>
+                                        </div>
+                                        <div class="stats d-flex flex-row gap-2">
+                                            <div class="react d-flex flex-row bg-light p-1 rounded shadow-sm"><i class="bi bi-hand-thumbs-up-fill"></i><i class="bi bi-heart-fill heart"></i><i class="bi bi-emoji-frown-fill sad"></i></i><span class="number_reactions ms-2">10</span></div>
+                                           <div class="others_react d-flex flex-row gap-4 p-1"><i class="bi bi-chat"> 2</i></div>
+                                        </div>
+                                        
+                                    </div>
+                                    
+                                    </div>
+                                </div>
+                           </div>
+                                <div class="card mb-3 w-100">
+                                <div class="row g-0">
+                                    
+                                    <div class="col-md-2 p-2">
+                                        
+                                    <img src="/assets/halloween_monstaer_avatar-04.png" class="img-fluid rounded-start" alt="...">
+                                    <h3 class="text-body-secondary usernameText text-center mt-2">BarkingFluffySquid</h3>
+                                    </div>
+                                    <div class="col-md-10">
+                                    <div class="card-body">
+                                       <div class="d-flex flex-lg-row flex-column-reverse justify-content-between mb-2 align-items-center"><h5 class="card-title mb-lg-0">The Graveyard boat</h5><a href="#" type="button" class="my-0 btn btn-light align-self-center">View Profile</a></div>
+                                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit unde ut dolore amet qui fugit inventore assumenda. Tenetur atque alias magnam rem quis! Pariatur aspernatur ipsa ipsam fuga temporibus. Laudantium amet, dolor incidunt aperiam sunt odio accusantium alias cupiditate illo tempore, exercitationem autem dolore eum dolores doloribus deserunt iure nobis! Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium quod unde id repellat dignissimos repudiandae cumque, debitis accusamus non molestias, quia delectus voluptatum harum asperiores excepturi labore fugit in sed nisi voluptates cum at sapiente. Veniam accusamus nemo ipsam iusto nobis exercitationem amet placeat quas dolorem repellat quisquam, ducimus labore sit eaque commodi qui esse nam laudantium. Natus voluptates tempore animi dolores repudiandae sunt? Exercitationem in doloribus quae dolorem fugiat fuga error voluptate iste fugit quo voluptates asperiores repudiandae blanditiis itaque architecto voluptatum culpa sunt, ducimus magni pariatur eveniet libero non! Nemo, voluptas. Quo, placeat incidunt. Voluptatibus optio cupiditate tenetur!</p>
+                                        <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+                                        <div class="myReactions d-flex flex-row gap-3 mb-4 mt-2">
+                                            <button type="button" class="btn btn-light"><i class="bi bi-hand-thumbs-up-fill"></i> React</button><button type="button" class="btn btn-light">Comment</button>
+                                        </div>
+                                        <div class="stats d-flex flex-row gap-2">
+                                            <div class="react d-flex flex-row bg-light p-1 rounded shadow-sm"><i class="bi bi-hand-thumbs-up-fill"></i><span class="number_reactions ms-2">2</span></div>
+                                           <div class="others_react d-flex flex-row gap-4 p-1"><i class="bi bi-chat"> 0</i></div>
+                                        </div>
+                                        
+                                    </div>
+                                    
+                                    </div>
+                                    </div>
+                                </div>
+                            <div class="card mb-3 w-100">
+                                <div class="row g-0">
+                                    
+                                    <div class="d-flex col-md-2 p-2 align-items-center justify-content-center flex-column">
+                                      
+                                    <img src="/assets/halloween_monstaer_avatar-06.png" class="img-fluid rounded-start" alt="...">
+                                    <h3 class="text-body-secondary usernameText text-center mt-2">JinglyButterFly</h3>
+                                    </div>
+                                    <div class="col-md-10">
+                                    <div class="card-body">
+                                        <div class="d-flex flex-lg-row flex-column-reverse justify-content-between mb-2 align-items-center"><h5 class="card-title mb-lg-0">The Day the Monkeys Escaped</h5><a href="#" type="button" class="my-0 btn btn-light align-self-center">View Profile</a></div>
+                                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit unde ut dolore amet qui fugit inventore assumenda. Tenetur atque alias magnam rem quis! Pariatur aspernatur ipsa ipsam fuga temporibus. Laudantium amet, dolor incidunt aperiam sunt odio accusantium alias cupiditate illo tempore, exercitationem autem dolore eum dolores doloribus deserunt iure nobis! Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium quod unde id repellat dignissimos repudiandae cumque, debitis accusamus non molestias, quia delectus voluptatum harum asperiores excepturi labore fugit in sed nisi voluptates cum at sapiente. Veniam accusamus nemo ipsam iusto nobis exercitationem amet placeat quas dolorem repellat quisquam, ducimus labore sit eaque commodi qui esse nam laudantium. Natus voluptates tempore animi dolores repudiandae sunt? Exercitationem in doloribus quae dolorem fugiat fuga error voluptate iste fugit quo voluptates asperiores repudiandae blanditiis itaque architecto voluptatum culpa sunt, ducimus magni pariatur eveniet libero non! Nemo, voluptas. Quo, placeat incidunt. Voluptatibus optio cupiditate tenetur!</p>
+                                        <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+                                        <div class="myReactions d-flex flex-row gap-3 mb-4 mt-2">
+                                            <button type="button" class="btn btn-light"><i class="bi bi-hand-thumbs-up-fill"></i> React</button><button type="button" class="btn btn-light">Comment</button>
+                                        </div>
+                                        <div class="stats d-flex flex-row gap-2">
+                                            <div class="react d-flex flex-row bg-light p-1 rounded shadow-sm"><i class="bi bi-hand-thumbs-up-fill"></i><i class="bi bi-heart-fill heart"></i><i class="bi bi-emoji-frown-fill sad"></i><i class="bi bi-emoji-smile-fill smile"></i><i class="bi bi-emoji-laughing-fill happy"></i><span class="number_reactions ms-2">30</span></div>
+                                           <div class="others_react d-flex flex-row gap-4 p-1"><i class="bi bi-chat"> 10</i></div>
+                                        </div>
+                                        
+                                    </div>
+                                    
+                                    </div>
+                                </div>
+                            
+                            </div>
+                        </div>
+                        </div>
+                    <!--FRIENDS TAB-->
+                    <div class="tab-pane fade" id="friends-tab-pane" role="tabpanel" aria-labelledby="pills-friends-tab" tabindex="0">
+                        <h2 class="profile_title">My Friends</h2><hr>
+                        <h4>Friends in My Group</h4>
+                        <h4 class="small mb-5">Note: friends in your group are here to stay! You don't have messaging limitations and you can't unfriend them</h4>
+                        <div class="d-flex w-100 flex-grow-1 flex-row flex-wrap" id="friends">
+                            
+                            <div class="card mb-3 col-lg-3 col-12 p-2 rounded">
+                            <div class="row g-0  bg-white shadow-sm rounded friend">
+                                <div class="col-12 d-flex justify-content-center align-items-center">
+                                    <div class="avatar-img"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid" alt="..."></div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="card-body">
+                                        <div class="friendCardHeader d-flex flex-row justify-content-center"><h5 class="card-title">SpookyCupcakeSpider</h5></div>
+                                        <div class="react d-flex flex-column bg-white p-1 rounded shadow-sm justify-content-center align-items-center"><div class="d-flex flex-row"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-11.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-10.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-12.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-13.png" class="img-fluid"><i class="bi bi-plus-circle-fill"></i></div><span class="number_reactions ms-2">20 Mutual Friends</span></div>
+                                        <div class="d-flex friend_actions mt-4 gap-1 flex-column "><button type="button" class="btn btn-light" id="sendMessage">Send Message</button><button type="button" class="btn btn-primary" id="viewProfile">View Profile</button></div>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+
+                            <div class="card mb-3 col-lg-3 col-12 p-2 rounded">
+                            <div class="row g-0  bg-white shadow-sm rounded friend">
+                                <div class="col-12 d-flex justify-content-center align-items-center">
+                                    <div class="avatar-img"><img src="assets/halloween_monstaer_avatar-11.png" class="img-fluid" alt="..."></div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="card-body">
+                                        <div class="friendCardHeader d-flex flex-row justify-content-center"><h5 class="card-title">FunnyElephantHat</h5></div>
+                                        <div class="react d-flex flex-column bg-white p-1 rounded shadow-sm justify-content-center align-items-center"><div class="d-flex flex-row"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-11.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-10.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-12.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-13.png" class="img-fluid"><i class="bi bi-plus-circle-fill"></i></div><span class="number_reactions ms-2">10 Mutual Friends</span></div>
+                                        <div class="d-flex friend_actions mt-4 gap-1 flex-column "><button type="button" class="btn btn-light" id="sendMessage">Send Message</button><button type="button" class="btn btn-primary" id="viewProfile">View Profile</button></div>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+
+                            <div class="card mb-3 col-lg-3 col-12 p-2 rounded">
+                            <div class="row g-0  bg-white shadow-sm rounded friend">
+                                <div class="col-12 d-flex justify-content-center align-items-center">
+                                    <div class="avatar-img"><img src="assets/halloween_monstaer_avatar22.png" class="img-fluid" alt="..."></div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="card-body">
+                                        <div class="friendCardHeader d-flex flex-row justify-content-center"><h5 class="card-title">SparklyKittenPaws</h5></div>
+                                        <div class="react d-flex flex-column bg-white p-1 rounded shadow-sm justify-content-center align-items-center"><div class="d-flex flex-row"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-11.png" class="img-fluid"></div><span class="number_reactions ms-2">2 Mutual Friends</span></div>
+                                        <div class="d-flex friend_actions mt-4 gap-1 flex-column "><button type="button" class="btn btn-light" id="sendMessage">Send Message</button><button type="button" class="btn btn-primary" id="viewProfile">View Profile</button></div>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+
+                            <div class="card mb-3 col-lg-3 col-12 p-2 rounded">
+                            <div class="row g-0  bg-white shadow-sm rounded friend">
+                                <div class="col-12 d-flex justify-content-center align-items-center">
+                                    <div class="avatar-img"><img src="assets/halloween_monstaer_avatar-14.png" class="img-fluid" alt="..."></div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="card-body">
+                                        <div class="friendCardHeader d-flex flex-row justify-content-center"><h5 class="card-title">StinkyGatorTree</h5></div>
+                                        <div class="react d-flex flex-column bg-white p-1 rounded shadow-sm justify-content-center align-items-center"><div class="d-flex flex-row"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-12.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-10.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-12.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-13.png" class="img-fluid"><i class="bi bi-plus-circle-fill"></i></div><span class="number_reactions ms-2">25 Mutual Friends</span></div>
+                                        <div class="d-flex friend_actions mt-4 gap-1 flex-column "><button type="button" class="btn btn-light" id="sendMessage">Send Message</button><button type="button" class="btn btn-primary" id="viewProfile">View Profile</button></div>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+
+                           <div class="card mb-3 col-lg-3 col-12 p-2 rounded">
+                            <div class="row g-0  bg-white shadow-sm rounded friend">
+                                <div class="col-12 d-flex justify-content-center align-items-center">
+                                    <div class="avatar-img"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid" alt="..."></div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="card-body">
+                                        <div class="friendCardHeader d-flex flex-row justify-content-center"><h5 class="card-title">HappyDragonDress</h5></div>
+                                        <div class="react d-flex flex-column bg-white p-1 rounded shadow-sm justify-content-center align-items-center"><div class="d-flex flex-row"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-11.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-10.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-12.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-13.png" class="img-fluid"><i class="bi bi-plus-circle-fill"></i></div><span class="number_reactions ms-2">20 Mutual Friends</span></div>
+                                        <div class="d-flex friend_actions mt-4 gap-1 flex-column "><button type="button" class="btn btn-light" id="sendMessage">Send Message</button><button type="button" class="btn btn-primary" id="viewProfile">View Profile</button></div>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+
+                           <div class="card mb-3 col-lg-3 col-12 p-2 rounded">
+                            <div class="row g-0  bg-white shadow-sm rounded friend">
+                                <div class="col-12 d-flex justify-content-center align-items-center">
+                                    <div class="avatar-img"><img src="assets/halloween_monstaer_avatar-07.png" class="img-fluid" alt="..."></div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="card-body">
+                                        <div class="friendCardHeader d-flex flex-row justify-content-center"><h5 class="card-title">ZappyComputerFace</h5></div>
+                                        <div class="react d-flex flex-column bg-white p-1 rounded shadow-sm justify-content-center align-items-center"><div class="d-flex flex-row"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-11.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-10.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-12.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-13.png" class="img-fluid"><i class="bi bi-plus-circle-fill"></i></div><span class="number_reactions ms-2">18 Mutual Friends</span></div>
+                                        <div class="d-flex friend_actions mt-4 gap-1 flex-column "><button type="button" class="btn btn-light" id="sendMessage">Send Message</button><button type="button" class="btn btn-primary" id="viewProfile">View Profile</button></div>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+
+                            <div class="card mb-3 col-lg-3 col-12 p-2 rounded">
+                            <div class="row g-0  bg-white shadow-sm rounded friend">
+                                <div class="col-12 d-flex justify-content-center align-items-center">
+                                    <div class="avatar-img"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid" alt="..."></div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="card-body">
+                                        <div class="friendCardHeader d-flex flex-row justify-content-center"><h5 class="card-title">GreenOliveHeart</h5></div>
+                                        <div class="react d-flex flex-column bg-white p-1 rounded shadow-sm justify-content-center align-items-center"><div class="d-flex flex-row"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-15.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-10.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-12.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-13.png" class="img-fluid"><i class="bi bi-plus-circle-fill"></i></div><span class="number_reactions ms-2">10 Mutual Friends</span></div>
+                                        <div class="d-flex friend_actions mt-4 gap-1 flex-column "><button type="button" class="btn btn-light" id="sendMessage">Send Message</button><button type="button" class="btn btn-primary" id="viewProfile">View Profile</button></div>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+
+                           
+                        </div>
+
+                            <!--friends in other groups-->
+                            
+
+                            
+                            
+                       
+                        <h4 class="mt-5">Other Friends</h4>
+                        <h4 class="small mb-5">Note: friends from other groups have messaging limitations</h4>
+                        <div class="d-flex w-100 flex-grow-1 flex-row flex-wrap" id="other_friends">
+                            <div class="card mb-3 col-lg-3 col-12 p-2 rounded">
+                            <div class="row g-0  bg-white shadow-sm rounded friend">
+                                <div class="col-12 d-flex justify-content-center align-items-center">
+                                    <div class="avatar-img"><img src="assets/halloween_monstaer_avatar22.png" class="img-fluid" alt="..."></div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="card-body">
+                                        <div class="friendCardHeader d-flex flex-row justify-content-center"><h5 class="card-title">SmellySeltzerKid</h5></div>
+                                        <div class="react d-flex flex-column bg-white p-1 rounded shadow-sm justify-content-center align-items-center"><div class="d-flex flex-row"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar22.png" class="img-fluid"></div><span class="number_reactions ms-2">1 Mutual Friend</span></div>
+                                        <div class="d-flex friend_actions mt-4 gap-1 flex-column "><button type="button" class="btn btn-light">Unfriend</button><button type="button" class="btn btn-light" id="sendMessage">Send Message</button><button type="button" class="btn btn-primary" id="viewProfile">View Profile</button></div>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+
+                            <div class="card mb-3 col-lg-3 col-12 p-2 rounded">
+                            <div class="row g-0  bg-white shadow-sm rounded friend">
+                                <div class="col-12 d-flex justify-content-center align-items-center">
+                                    <div class="avatar-img"><img src="assets/halloween_monstaer_avatar24.png" class="img-fluid" alt="..."></div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="card-body">
+                                        <div class="friendCardHeader d-flex flex-row justify-content-center"><h5 class="card-title">YellingBlueMouse</h5></div>
+                                        <div class="react d-flex flex-column bg-white p-1 rounded shadow-sm justify-content-center align-items-center"><div class="d-flex flex-row"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-11.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-10.png" class="img-fluid"></div><span class="number_reactions ms-2">2 Mutual Friends</span></div>
+                                        <div class="d-flex friend_actions mt-4 gap-1 flex-column "><button type="button" class="btn btn-light">Unfriend</button><button type="button" class="btn btn-light" id="sendMessage">Send Message</button><button type="button" class="btn btn-primary" id="viewProfile">View Profile</button></div>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+
+                            <div class="card mb-3 col-lg-3 col-12 p-2 rounded">
+                            <div class="row g-0  bg-white shadow-sm rounded friend">
+                                <div class="col-12 d-flex justify-content-center align-items-center">
+                                    <div class="avatar-img"><img src="assets/halloween_monstaer_avatar21.png" class="img-fluid" alt="..."></div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="card-body">
+                                        <div class="friendCardHeader d-flex flex-row justify-content-center"><h5 class="card-title">SmilingTrumpetPad</h5></div>
+                                        <div class="react d-flex flex-column bg-white p-1 rounded shadow-sm justify-content-center align-items-center"><div class="d-flex flex-row"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-11.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-10.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-12.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-13.png" class="img-fluid"><i class="bi bi-plus-circle-fill"></i></div><span class="number_reactions ms-2">10 Mutual Friends</span></div>
+                                        <div class="d-flex friend_actions mt-4 gap-1 flex-column "><button type="button" class="btn btn-light">Unfriend</button><button type="button" class="btn btn-light" id="sendMessage">Send Message</button><button type="button" class="btn btn-primary" id="viewProfile">View Profile</button></div>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+
+
+                        </div>
+                        
+                    </div>
+                    <div class="tab-pane fade" id="request-tab-pane" role="tabpanel" aria-labelledby="pills-requests-tab" tabindex="0">
+                        <h2 class="profile_title">Friend Requests</h2>   
+                        <div class="card mb-3 w-100" >
+
+                                <div class="row g-0 p-2">
+                                    
+                                    <div class="d-flex col-md-1 justify-content-center align-items-center">
+                                        <div class="d-flex avatar-img justify-content-center align-items-center"><img src="/assets/halloween_monstaer_avatar-08.png" class="img-fluid" alt="..."></div>
+                                    </div>
+                                    <div class="d-flex col-md-11 flex-column">
+                                    <div class="d-flex justify-content-lg-between flex-lg-row flex-column align-items-center">
+                                    <div class="d-flex flex-column align-items-start ms-4"><h5 class="card-title my-1">HuggyPuppyBear</h5>
+                                        <p class="text-body-secondary mb-1 ">Requested 3 days ago</p>
+                                            <div class="react d-flex flex-lg-row flex-column mb-1 justify-content-center align-items-center"><div class="d-flex flex-row image-row"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-11.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-10.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-12.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-13.png" class="img-fluid"><i class="bi bi-plus-circle-fill"></i></div><span class="number_reactions ms-2">10 Mutual Friends</span></div>
+                                    </div>
+                                        <div class="d-flex friend_actions mx-4 gap-1 flex-row h-50"><button type="button" class="btn btn-light">Decline</button><button type="button" class="btn btn-primary" id="viewProfile">Accept</button></div>
+                                        
+                                    </div>
+                                    </div>
+                                </div>
+                            </div> 
+
+                            <div class="card mb-3 w-100" >
+                                <div class="row g-0 p-2">
+                                    <div class="d-flex col-md-1 justify-content-center align-items-center">
+                                        <div class="d-flex avatar-img justify-content-center align-items-center"><img src="/assets/halloween_monstaer_avatar18.png" class="img-fluid" alt="..."></div>
+                                    </div>
+                                    <div class="col-md-11">
+                                    <div class="d-flex justify-content-lg-between flex-lg-row flex-column align-items-center">
+                                     <div class="d-flex flex-column align-items-start ms-4"><h5 class="card-title my-1">HuggyPuppyBear</h5>
+                                        <p class="text-body-secondary mb-1 ">Requested 3 days ago</p>
+                                            <div class="react d-flex flex-lg-row flex-column mb-1 justify-content-center align-items-center"><div class="d-flex flex-row image-row"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-11.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-10.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-12.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-09.png" class="img-fluid"><img src="assets/halloween_monstaer_avatar-13.png" class="img-fluid"><i class="bi bi-plus-circle-fill"></i></div><span class="number_reactions ms-2">10 Mutual Friends</span></div>
+                                    </div>
+                                        <div class="d-flex friend_actions mx-4 gap-1 flex-row h-50"><button type="button" class="btn btn-light">Decline</button><button type="button" class="btn btn-primary" id="viewProfile">Accept</button></div>
+                                        
+                                    </div>
+                                    </div>
+                                </div>
+                            </div> 
+
+                    </div>
+            </div>
+        </div>
+
+    </div>
+
+        </div>
+
+    </div>
+   
+    
+   
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>   
+</body>
+</html>

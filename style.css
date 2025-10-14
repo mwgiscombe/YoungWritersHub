@@ -1,1 +1,107 @@
-#bigheader{background-image: url("/assets/friends.jpg");}
+body{margin: 0; padding: 0;}
+#image_bg_home{background-image: url("https://images.unsplash.com/photo-1639342006451-40b9029d7286?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"); height: 100vh; position: fixed; width: 100vw; background-repeat: no-repeat; background-size: cover; z-index: -3;}
+#overlay{height: 100vh; width: 100vw; background-color: rgba(255, 255, 255,.8); z-index: -2; position: fixed;}
+html{font-size: 20px;
+--purple-gradient: linear-gradient(#6748EA, #A04FE2);
+--lighter-purple: #A04FE2;
+--dark-purple: #6748EA;
+--lucky-font: 'Luckiest Guy';
+overflow-y: scroll;
+}
+html h1, h2, h3, h4, h5{font-family: Nunito;}
+.btn-primary{background-color: var(--dark-purple) !important; border: 1px solid var(--dark-purple) !important}
+.btn-primary:hover{background-color: var(--lighter-purple) !important; border: 1px solid var(--lighter-purple) !important;}
+#profile_tabs .nav-link.active {background-color: white; color: var(--dark-purple);}
+#profile_tabs .nav-link{color:	#222222;}
+/*NAVBAR*/
+.logo{font-family: var(--lucky-font); color: var(--dark-purple)}
+
+/*LANDING PAGE*/
+/*BUTTONS*/
+.header_button{border-radius: 20px; font-size: 1.2em}
+#get_started{background-image: var(--purple-gradient); height: 4em; color: white; font-weight: bold; border: 0; transition: all .3s;}
+#get_started:hover{transform: scale(1.1); transition: all .3s; box-shadow: 3px 1px  10px var(--dark-purple);}
+#learn_more{border: 2px solid var(--dark-purple); font-weight: bold; color: var(--dark-purple); transition: all .3s;}
+#learn_more:hover{background-color: var(--dark-purple); color: white; transition: all .3s;}
+
+
+/*LOGIN FORM*/
+#form_button{background-color: var(--dark-purple); text-decoration:none; color: white; font-weight: 600; border: 1px solid var(--dark-purple); transition: .3s;}
+#form_button:hover{color: var(--dark-purple); background-color: white; border: 1px solid var(--dark-purple); transition: .3s;}
+.form_container{max-width: 700px; width: 100%; background-color:white; border-radius: 20px;}
+.form_container h3{font-size: 1em !important;}
+#loginForm input{background-color: lightgray; border-radius: 10px; height: 2.5em;}
+#loginForm button{background-color: var(--dark-purple); border-radius: 10px; height: 2.5em;}
+
+.inner{width: 80%;}
+
+.header_container h3{text-align: left; font-size: 2em;}
+#header_badge{ width: auto; background-color: rgba(114,73,232, .1); color: var(--dark-purple)}
+.mini_badges i{color: var(--dark-purple)}
+#header_badge_spinner{animation-duration: 1s !important;}
+#big_title{background-image: var(--purple-gradient); background-clip: text; color: transparent; font-family: 'Luckiest Guy'; font-size: 6em; text-align: left; }
+#bigheader{height:100vh; justify-content: center; align-items: center;}
+
+
+
+/*FEED AND STUFF PAGE*/
+
+.profile{margin-top: 200px;}
+#avatar img{max-height: 200px;}
+.profile_stats{font-size: 1em;}
+.accented_text{color: var(--dark-purple)}
+#profile_tabs_content{min-height: 50vh;}
+#write-tab-pane{min-height: 50vh;}
+#myWriting{min-height: 25vh;}
+.myWritingCard .card-text{max-height: 300px !important;}
+.visibilityBadge{position: absolute; top: -5px; right: -5px}
+.purpleBadge{background-color: var(--lighter-purple) !important; color: white !important;}
+.modal-dialog{max-width: 80% !important;}
+/*friend writing tab*/
+#friend_writing a{text-decoration: none; color:#222222;}
+.usernameText{font-size: .9em }
+.profile_title{margin-bottom: 20px;  font-family: Nunito;}
+
+.card-body{}
+.card-text{max-height: 150px !important; overflow: hidden;}
+.react i, .react img{color: var(--dark-purple); transition: all .2s;border: 1px solid lightgray; border-radius: 50%; justify-content: center; align-items:center; background-color: white; aspect-ratio: 1/1; width: 30px; display:inline-flex; height: 30px; margin-left: -10px}
+.react .heart{color: red !important}
+.react .sad{color:#6495ED}
+.react .smile{color: palevioletred;}
+.react .happy{color: magenta}
+.number_reactions{color: var(--dark-purple); font-weight: bold;}
+.others_react i{color: var(--dark-purple); height: 30px;}
+#friend_writing a{margin: 20px 0}
+.profile-btn{background-color: var(--dark-purple); color: white !important; border: 0px !important}
+
+/*friends tab*/
+.avatar-img{border-radius: 50%; border: 1px solid var(--lighter-purple) !important; overflow: hidden; background-color: white; height: 100px; width: 100px; aspect-ratio: 1/1; }
+.avatar-img img{width: 100px; height: 100px;}
+.friend{border: 0px;}
+.react img{height: 30px; width: 30px; border-radius: 50%;}
+#friends .card-title{text-align: center !important;}
+.image-row{padding-left: 10px;}
+#friends .card, #other_friends .card{border: 0px !important}
+/*post form*/
+#private{display: inline;}
+#public{display: none;}
+#save{display: inline;}
+#publish{display:none;}
+.fakeInput{width: 80%; min-height: 60px; border:1px solid #E5E4E2; border-radius: 20px; }
+.fakeInput:hover{background-color:#E5E4E2 }
+
+#post_vis input[type="checkbox"]:checked ~ label #private, #publish{display:none}
+#post_vis input[type="checkbox"]:checked ~ label #public{display: inline;}
+
+@media screen and (max-width: 768px ){
+    #category_section{margin-bottom: 2rem;}
+    .friend-card{ margin: auto; text-align: center; padding: 1em;}
+    .friend-card img{width: 100px !important; border-radius: 50% !important; margin: auto;}
+    .friend-name{flex-direction: column;}
+    .writingAvatar {display:none !important;}
+    #big_title{font-size: 4em}
+    #header_badge{font-size: .6em;}
+    .header_button{font-size: .8em;}
+    .summary{font-size: 1em;}
+    .profile{margin-top: 150px;}
+}
